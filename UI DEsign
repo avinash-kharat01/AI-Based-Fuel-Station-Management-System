@@ -1,0 +1,83 @@
+UI Design Wireframes
+1. Login Screen
+text
+-----------------------------------
+|           Fuel Station          |
+|           Login Page            |
+|-------------------------------|
+| Email:    [__________________] |
+| Password: [__________________] |
+| [ ] Show Password               |
+|                               |
+|        [ Login Button ]        |
+|                               |
+|       Forgot Password?         |
+-----------------------------------
+2. Employee Dashboard
+text
+--------------------------------------------------------
+| Welcome, [Employee Name]         [Logout]             |
+|------------------------------------------------------|
+| Customers Attended:  [ 25 ]    | Notifications (3)   |
+| Shift Duration:      [ 6 hrs ]  |                     |
+|------------------------------------------------------|
+|                       Quick Actions                  |
+|  [ Scan QR Code ]    [ View Leaderboard ]            |
+|------------------------------------------------------|
+
+Recent Activity:
+- John Doe paid for 10L diesel
+- Fuel level low alert: Diesel - 1500L left
+- Booking confirmed: 15L petrol at 3 PM
+--------------------------------------------------------
+3. Admin Dashboard
+text
+-------------------------------------------------------------
+| Admin Panel                                  [Logout]       |
+|-----------------------------------------------------------|
+| Fuel Reservoir Status     | Fuel Price Management          |
+| Petrol: [|||||||| 75% ]   | Petrol Price: [ ₹ 95.00 ] [Update] |
+| Diesel: [||||| 50%   ]    | Diesel Price: [ ₹ 88.00 ] [Update]  |
+| Nat Gas: [||| 30%    ]    | Nat Gas Price: [ ₹ 60.00 ] [Update]  |
+| [ Refuel Button ]                                          |
+|-----------------------------------------------------------|
+| Employee Leaderboard             | Booking Schedule        |
+| [1] Jane Smith - 32 customers    | Today: 15 bookings      |
+| (see the generated image above) Mark Lee - 28 customers      | Tomorrow: 10 bookings   |
+| [asset:1] Alice Kim - 27 customers     |                         |
+|-----------------------------------------------------------|
+| Notifications & Alerts                                      |
+| - Low fuel alert: Natural Gas                               |
+| - Price updated for Diesel                                  |
+|-----------------------------------------------------------|
+| Reports & Analytics                                        |
+| [ View Sales ]  [ Employee Performance ]  [ Fuel Usage ]  |
+-------------------------------------------------------------
+4. Customer Booking & Payment
+text
+--------------------------------------------------------
+| Fuel Booking                                   [Logout]|
+|------------------------------------------------------|
+| Fuel Type:    ( ) Petrol  ( ) Diesel  ( ) Nat Gas     |
+| Quantity:    [_____ liters]                          |
+| Date & Time: [_____ select date & time]             |
+|------------------------------------------------------|
+| Payment Method: [UPI / Card / Wallet]                |
+| [ Pay & Generate QR Code ]                           |
+|------------------------------------------------------|
+
+QR Code: [Displayed Here After Payment]  
+Booking Confirmation Number: ABC12345
+--------------------------------------------------------
+5. Leaderboard Screen
+text
+------------------------------------------------------
+| Employee Leaderboard                         [Back] |
+|----------------------------------------------------|
+| Rank | Employee Name | Customers Served | Score    |
+|----------------------------------------------------|
+| 1    | Jane Smith    | 32               | 96       |
+| 2    | Mark Lee      | 28               | 88       |
+| 3    | Alice Kim     | 27               | 85       |
+| ...  | ...          | ...              | ...      |
+------------------------------------------------------
